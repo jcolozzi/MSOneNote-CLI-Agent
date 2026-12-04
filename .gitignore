@@ -1,0 +1,25 @@
+# OneNote files, packages, exports, and backups (protect against accidental PHI commits)
+*.one
+*.onepkg
+*.onetoc2
+*.pdf
+*.docx
+*.doc
+*.mht
+*.xps
+*.html
+*.png
+*.jpg
+
+# Local logs, tasks, and scratch files
+logs/
+tasks/
+*.ps1xml.bak
+RUBBER_DUCK.md
+todo.md
+
+# OS & editor junk
+Thumbs.db
+.DS_Store
+.vscode/*
+!.vscode/settings.json
